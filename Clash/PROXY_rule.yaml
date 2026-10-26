@@ -9,6 +9,8 @@ payload:
   - DOMAIN-SUFFIX,googleapis.com
   - DOMAIN-KEYWORD,lanhaijiasu
   - DOMAIN-KEYWORD,tmdb
+  # AI
+  - DOMAIN-SUFFIX,oixcloud.com
     # 通用国外服务
   - DOMAIN-SUFFIX,fanart.tv
   - DOMAIN-SUFFIX,tmdb.org
