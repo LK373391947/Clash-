@@ -6,7 +6,6 @@ payload:
   - DOMAIN-SUFFIX,lanhaijiasu.cloud
   - DOMAIN-SUFFIX,machbbs.com
   - DOMAIN-SUFFIX,dalao.im
-  - DOMAIN-SUFFIX,googleapis.com
   - DOMAIN-KEYWORD,lanhaijiasu
   - DOMAIN-KEYWORD,tmdb
   # AI
@@ -21,7 +20,6 @@ payload:
 
   # 开发相关
   - DOMAIN-KEYWORD,docker
-  - DOMAIN-KEYWORD,github
   # 司机社类网站
   - DOMAIN-SUFFIX,urlimage.cc
   - DOMAIN-SUFFIX,sjs47.me
@@ -53,7 +51,6 @@ payload:
   - DOMAIN-SUFFIX,fastlydns.net
   - DOMAIN-KEYWORD,eufylife
   - DOMAIN-SUFFIX,xdaforums.com
-  - DOMAIN-SUFFIX,npmjs.org
   - DOMAIN-SUFFIX,decompiler.com
   # AI
   - DOMAIN-SUFFIX,firecrawl.dev
