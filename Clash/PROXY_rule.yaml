@@ -1,6 +1,5 @@
 # NAME: 自定义代理规则
 payload:
-  - DOMAIN,fhnfile.oss-cn-shenzhen.aliyuncs.com
   # 个人博客
   - DOMAIN-SUFFIX,bulianglin.com
   - DOMAIN-SUFFIX,lanhaijiasu.cloud
