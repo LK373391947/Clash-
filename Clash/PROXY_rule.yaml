@@ -2,10 +2,8 @@
 payload:
   # 个人博客
   - DOMAIN-SUFFIX,bulianglin.com
-  - DOMAIN-SUFFIX,lanhaijiasu.cloud
   - DOMAIN-SUFFIX,machbbs.com
   - DOMAIN-SUFFIX,dalao.im
-  - DOMAIN-KEYWORD,lanhaijiasu
   - DOMAIN-KEYWORD,tmdb
   # AI
   - DOMAIN-SUFFIX,oixcloud.com
@@ -68,7 +66,7 @@ payload:
   - DOMAIN-SUFFIX,ipaomtk.com
   - DOMAIN-SUFFIX,bilin.eu.org
   - DOMAIN-SUFFIX,decrypt.day
-  - DOMAIN-SUFFIX,maytec.de 
+  - DOMAIN-SUFFIX,maytec.de
   
   # http代理端口
   # - DST-PORT,7890
